@@ -5,7 +5,7 @@ Input ← AoCGet 2026 2
 Cycle ← "roygbv"
 
 RobotSlidingWindow ← ⊂ ⊃($"r_"⊢|⧈₂∘)
-CountSingleStep    ← +1◿ ⧻ Cycle -1 /-⊟⊃(⊗⊙⊢Cycle|⊗⊙⊣Cycle)
+CountSingleStep    ← +₁◿⧻⟜(-₁/-⊟∩⊗⊃⊙⊢⊙⊣) Cycle
 
 # Part₁ ← /+(+1◿6-1)≡/- ≡(⊟⊃(⊗⊙⊢Cycle|⊗⊙⊣Cycle)) RobotSlidingWindow
 Part₁ ← /+ ≡CountSingleStep RobotSlidingWindow
